@@ -28,7 +28,7 @@ sudo apt install ./CompactStudioCode-3.0.0.0-Linux.deb
 
 ### Snap Store (All Major Linux Distros)
 ```bash
-sudo snap install codepro-ide
+sudo snap install compactstudiocode
 ```
 
 ### Universal `.sh` Installer
