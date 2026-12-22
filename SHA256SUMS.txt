@@ -1,0 +1,3 @@
+23de04992c7fadd591acf7fb68f793c2535b3902054efc565684445e08820612  CompactStudioCode-3.0.0.0-Linux.deb
+46c741521521459ef73e5ea9b25544b443fd5b789714a13dd5ebdde26aa2010c  CompactStudioCode-3.0.0.0-Linux.sh
+d9f429f23228fecf701e0c80bb71a39c619c41830611864e52c1a539a7418a3d  CompactStudioCode-3.0.0.0-Linux.tar.gz
