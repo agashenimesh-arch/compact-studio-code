@@ -1,0 +1,2 @@
+26d989d2b8071a3a691328fd82d15592f372112c84d82ace895932595b883b63  CompactStudioCode-3.0.0.0-Windows-x64-Setup.exe
+70e7c8a26ada937afc7af187664ff5ace1851b39c1a067c2fed7fec1e59834e5  CompactStudioCode-3.0.0.0-Windows-x64.zip
