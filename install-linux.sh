@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="3.0.0.0"
+VERSION="4.0.0.0"
 REPO="agashenimesh-arch/compact-studio-code"
 RELEASE_BASE="https://github.com/${REPO}/releases/download/v${VERSION}"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]:-.}")" 2>/dev/null && pwd || pwd)"

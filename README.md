@@ -1,19 +1,31 @@
-# compact studio code — Linux Installers
+# compact studio code — Official Installers (`v4.0.0.0`)
 
-Official install-only distribution repository for **compact studio code** (`amd64` / `x86_64`).
+Official install-only distribution repository for **compact studio code**.
 **Only ready-to-install application packages are published here (no source code).**
 
-## Direct Downloads (`v3.0.0.0`)
-- **Ubuntu / Debian / Linux Mint / Pop!_OS / Kali / Zorin OS (`.deb`):**
-  [CompactStudioCode-3.0.0.0-Linux.deb](https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v3.0.0.0/CompactStudioCode-3.0.0.0-Linux.deb)
-- **Universal Linux Self-Extracting Installer (`.sh`):**
-  [CompactStudioCode-3.0.0.0-Linux.sh](https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v3.0.0.0/CompactStudioCode-3.0.0.0-Linux.sh)
-- **Portable Archive for Fedora / Arch / Manjaro / openSUSE (`.tar.gz`):**
-  [CompactStudioCode-3.0.0.0-Linux.tar.gz](https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v3.0.0.0/CompactStudioCode-3.0.0.0-Linux.tar.gz)
-- **All Release Assets:**
-  [Releases Page](https://github.com/agashenimesh-arch/compact-studio-code/releases/tag/v3.0.0.0)
+## Windows Downloads (`v4.0.0.0`)
+- **Windows x64 Installer (`.exe`):**
+  [CompactStudioCode-4.0.0.0-Windows-x64-Setup.exe](https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v4.0.0.0/CompactStudioCode-4.0.0.0-Windows-x64-Setup.exe)
+- **Windows x64 Portable (`.zip`):**
+  [CompactStudioCode-4.0.0.0-Windows-x64.zip](https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v4.0.0.0/CompactStudioCode-4.0.0.0-Windows-x64.zip)
+- **Windows ARM64 Installer (`.exe`):**
+  [CompactStudioCode-4.0.0.0-Windows-arm64-Setup.exe](https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v4.0.0.0/CompactStudioCode-4.0.0.0-Windows-arm64-Setup.exe)
+- **Windows ARM64 Portable (`.zip`):**
+  [CompactStudioCode-4.0.0.0-Windows-arm64.zip](https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v4.0.0.0/CompactStudioCode-4.0.0.0-Windows-arm64.zip)
 
-## Quick Install
+## Linux Downloads (`v4.0.0.0`, `amd64`)
+- **Ubuntu / Debian / Linux Mint / Pop!_OS / Kali / Zorin OS (`.deb`):**
+  [CompactStudioCode-4.0.0.0-Linux.deb](https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v4.0.0.0/CompactStudioCode-4.0.0.0-Linux.deb)
+- **Universal Linux Self-Extracting Installer (`.sh`):**
+  [CompactStudioCode-4.0.0.0-Linux.sh](https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v4.0.0.0/CompactStudioCode-4.0.0.0-Linux.sh)
+- **Portable Archive for Fedora / Arch / Manjaro / openSUSE (`.tar.gz`):**
+  [CompactStudioCode-4.0.0.0-Linux.tar.gz](https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v4.0.0.0/CompactStudioCode-4.0.0.0-Linux.tar.gz)
+- **Snap Package (`.snap`):**
+  [compactstudiocode_4.0.0.0_amd64.snap](https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v4.0.0.0/compactstudiocode_4.0.0.0_amd64.snap)
+- **All Release Assets:**
+  [Releases Page](https://github.com/agashenimesh-arch/compact-studio-code/releases/tag/v4.0.0.0)
+
+## Quick Install (Linux)
 
 ### One-Command Auto Installer (Ubuntu / Debian / Fedora / Arch / openSUSE)
 ```bash
@@ -22,8 +34,8 @@ curl -fsSL https://raw.githubusercontent.com/agashenimesh-arch/compact-studio-co
 
 ### Ubuntu / Debian / Linux Mint / Pop!_OS (`.deb`)
 ```bash
-curl -fLO https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v3.0.0.0/CompactStudioCode-3.0.0.0-Linux.deb
-sudo apt install ./CompactStudioCode-3.0.0.0-Linux.deb
+curl -fLO https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v4.0.0.0/CompactStudioCode-4.0.0.0-Linux.deb
+sudo apt install ./CompactStudioCode-4.0.0.0-Linux.deb
 ```
 
 ### Snap Store (All Major Linux Distros)
@@ -33,16 +45,16 @@ sudo snap install compactstudiocode
 
 ### Universal `.sh` Installer
 ```bash
-curl -fLO https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v3.0.0.0/CompactStudioCode-3.0.0.0-Linux.sh
-chmod +x CompactStudioCode-3.0.0.0-Linux.sh
-./CompactStudioCode-3.0.0.0-Linux.sh
+curl -fLO https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v4.0.0.0/CompactStudioCode-4.0.0.0-Linux.sh
+chmod +x CompactStudioCode-4.0.0.0-Linux.sh
+./CompactStudioCode-4.0.0.0-Linux.sh
 ```
 
 ### Portable `.tar.gz`
 ```bash
-curl -fLO https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v3.0.0.0/CompactStudioCode-3.0.0.0-Linux.tar.gz
-tar -xzf CompactStudioCode-3.0.0.0-Linux.tar.gz
-./CompactStudioCode-3.0.0.0-Linux/bin/compact-studio-code
+curl -fLO https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v4.0.0.0/CompactStudioCode-4.0.0.0-Linux.tar.gz
+tar -xzf CompactStudioCode-4.0.0.0-Linux.tar.gz
+./CompactStudioCode-4.0.0.0-Linux/bin/compact-studio-code
 ```
 
 ## Verify Checksums
@@ -50,7 +62,7 @@ tar -xzf CompactStudioCode-3.0.0.0-Linux.tar.gz
 sha256sum -c SHA256SUMS.txt
 ```
 
-## Launch
-```bash
-compact-studio-code
-```
+## Privacy & Support
+- [Privacy Policy](PRIVACY.md)
+- [Report Issues / Support](https://github.com/agashenimesh-arch/compact-studio-code/issues)
+- Email: `agashenimesh@gmail.com`
