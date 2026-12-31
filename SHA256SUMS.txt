@@ -1,4 +1,3 @@
-427e85528b7f35d2c85942372c1e835fa8895f589406fa23b6f0ec6bbd65a3fc  CompactStudioCode-4.1.0.0-Linux.deb
-9c01bb3154b8ca6125dae66f242201149ed314042e625c286fd358cba85c8b53  CompactStudioCode-4.1.0.0-Linux.sh
-797ce2fcecaa66c2eaa5898db4e23bcd8b924c88ec93239fb2f505866cea5270  CompactStudioCode-4.1.0.0-Linux.tar.gz
-91199f10db6c1e46dfc2b7555e9c0f152dc9c6c43907219c22a4dd29e040b522  compactstudiocode_4.1.0.0_amd64.snap
+fa54542ae8e06790856ac9d5571bfdb7559e7f2ff5806284915e0366771d6d09  CompactStudioCode-4.2.0.0-Linux.deb
+622dbaf48def256576314f44d275db30b7c4eac5731b92e10153753790a04e55  CompactStudioCode-4.2.0.0-Linux.sh
+9d0342dceed913f6189532edf0e212238a2b08c5fcbd5250d110554428985332  CompactStudioCode-4.2.0.0-Linux.tar.gz

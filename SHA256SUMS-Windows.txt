@@ -1,6 +1,6 @@
-a6cde065018a10107c21ad9495c44cf2ec8776ac91cb37aa952d3c5b03b44121  CompactStudioCode-4.1.0.0-Windows-arm64-Setup.exe
-5d2732fe1cd9b08d11bb8c97bd948a277c46ac813716e42a62d46008a92703c5  CompactStudioCode-4.1.0.0-Windows-arm64.msi
-1a183421515f8162b5a605b45b51b940b73ff13c203a4face246105b702cde32  CompactStudioCode-4.1.0.0-Windows-arm64.zip
-4eeaa22dbf883f3b15b42290ef650320cadc5d94243e11835e4284f84f57410d  CompactStudioCode-4.1.0.0-Windows-x64-Setup.exe
-b66c77baa5c29cded88b55fbe7b0c9b467521efc9b21eed91bdb1b5c074510a5  CompactStudioCode-4.1.0.0-Windows-x64.msi
-68d2148aa76f7d4c9ff1cb3fd119c514a6c5bd689ef57dc90126c8915e925107  CompactStudioCode-4.1.0.0-Windows-x64.zip
+efef3a25601c145760abfc6226e4808c9b302b7b66c5608c3647dc284ef5b425  CompactStudioCode-4.2.0.0-Windows-x64-Setup.exe
+75f230f7d7431c43f74944316b5a6a8c71955224ab413d55f9ff10101d1b0b45  CompactStudioCode-4.2.0.0-Windows-x64.msi
+ae74da800f63d01f20c5defa4d4495d72fc50a2e198112bbbcce74484b433e74  CompactStudioCode-4.2.0.0-Windows-x64.zip
+7fefac125ffbd833fc2b47ce957f07c61f1d871f3f9ef7d631a0aa9d55f40c96  CompactStudioCode-4.2.0.0-Windows-arm64-Setup.exe
+c617e7f7b08a9a399c918b604c8316c1cb8ebf29d93697d924d8733bf516037f  CompactStudioCode-4.2.0.0-Windows-arm64.msi
+5d5187bed5a7aa4c6019ffe84522778eb0da726ae52ce4c2cbc115e1143b6db1  CompactStudioCode-4.2.0.0-Windows-arm64.zip
