@@ -24,6 +24,8 @@ Official install-only distribution repository for **compact studio code**.
   [CompactStudioCode-4.2.0.0-Linux.sh](https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v4.2.0.0/CompactStudioCode-4.2.0.0-Linux.sh)
 - **Portable Archive for Fedora / Arch / Manjaro / openSUSE (`.tar.gz`):**
   [CompactStudioCode-4.2.0.0-Linux.tar.gz](https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v4.2.0.0/CompactStudioCode-4.2.0.0-Linux.tar.gz)
+- **Snap Package (`.snap`):**
+  [compactstudiocode_4.2.0.0_amd64.snap](https://github.com/agashenimesh-arch/compact-studio-code/releases/download/v4.2.0.0/compactstudiocode_4.2.0.0_amd64.snap)
 - **Snap Store (All Major Linux Distros, `v4.2.0.0` `latest/stable`):**
   - [`compactstudiocode`](https://snapcraft.io/compactstudiocode) (`rev 8`, SHA-256 `cd17d5c34d5caa87def12172d9bc5adf8039e11a735e5509f4330b9e31069e2c`)
   - [`codepro-ide`](https://snapcraft.io/codepro-ide) (`rev 22`)
